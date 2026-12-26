@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Firm Foundation: Bible verses when your heart rate rises</title>
+<meta name="description" content="Firm Foundation uses your Apple Watch to notice a jump in heart rate and sends a Bible verse to your iPhone. 7 days free.">
+<meta name="theme-color" content="#141d2e">
+<link rel="icon" href="images/icon-180.png">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<link rel="preload" as="image" href="images/falls-tall.webp" media="(max-aspect-ratio: 1/1)">
+<link rel="preload" as="image" href="images/falls-wide.webp" media="(min-aspect-ratio: 1/1)">
+<link rel="preload" as="font" type="font/woff2" href="fonts/albert.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <picture class="falls"><source media="(min-aspect-ratio: 1/1)" srcset="images/falls-wide.webp"><img src="images/falls-tall.webp" alt=""></picture>
+  <canvas class="water" aria-hidden="true"></canvas>
+  <p class="brand"><img src="images/icon.webp" width="104" height="104" alt=""><span>Firm<br>Foundation</span></p>
+  <div class="copy">
+    <h1><span>Your <em>heart rate</em> jumps.</span> <span>A verse finds you.</span></h1>
+    <p class="lead">Firm Foundation uses your Apple Watch to know when to send a Bible verse to your iPhone.</p>
+    <a class="get" href="https://apps.apple.com/us/app/firm-foundation-bible-verses/id6801239262"><span>Get it on the App Store</span></a>
+    <p class="terms">7 days free, then $1.99 a month or $14.99 a year. Needs an Apple Watch and an iPhone with iOS 26.5 or later.</p>
+  </div>
+</header>
+
+<main>
+  <section class="show" id="app" aria-label="What Firm Foundation does">
+    <div class="stage">
+      <canvas aria-hidden="true"></canvas>
+      <div class="panel"><div class="say"><h2>A jump brings a <em>verse</em></h2><p>It knows your resting rate, and holds back when you’re likely working out.</p></div><img class="scr" src="images/screen-lock.webp" width="920" height="1999" alt="iPhone lock screen"><img class="card" src="images/card-note.webp" width="1000" height="351" alt="Notification: Take a breath. Fear you not; for I am with you."></div>
+      <div class="panel"><div class="say"><h2>Open it and <em>read</em></h2><p>Stay with the verse, save it, or read the whole chapter.</p></div><img class="scr" src="images/screen-home.webp" width="920" height="1999" alt="Firm Foundation showing Isaiah 41:10"><img class="card" src="images/card-verse.webp" width="900" height="640" alt=""></div>
+      <div class="panel"><div class="say"><h2>Then just <em>breathe</em></h2><p>Calm Mode is a simple breathing guide, right there in the app.</p></div><img class="scr" src="images/screen-calm.webp" width="920" height="1999" alt="Calm Mode over a mountain lake"></div>
+    </div>
+  </section>
+
+  <section class="close">
+    <h2>Your heart rate stays on your iPhone</h2>
+    <p>So does your history. There’s no account to make, and no ads or tracking in the app.</p>
+    <a class="get" href="https://apps.apple.com/us/app/firm-foundation-bible-verses/id6801239262"><span>Get it on the App Store</span></a>
+    <p class="terms">7 days free, then $1.99 a month or $14.99 a year. Renews automatically until you cancel in your Apple Account settings.</p>
+  </section>
+</main>
+
+<footer>
+  <nav aria-label="More">
+    <a href="privacy/">Privacy policy</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
+    <a href="mailto:firmfoundation247@gmail.com">Contact</a>
+  </nav>
+  <p>Firm Foundation is not a medical device and does not diagnose or treat any condition. Verses use the King James Version, lightly modernized.</p>
+  <p>Apple Watch, iPhone and App Store are trademarks of Apple Inc.</p>
+</footer>
+
+<script src="water.js"></script>
+<script src="phone.js" defer></script>
+</body>
+</html>
